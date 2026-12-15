@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env*
+*.pth
+*.pt
+*.safetensors
+*.npy
+*.npz
+*.ckpt
+*.zip
+*.log
+replay/
